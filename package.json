@@ -1,0 +1,42 @@
+{
+  "name": "meisim-mcp-server",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for MeiSIM USA — gives AI agents (Claude Desktop, Cursor, Zed, Continue) the ability to provision real US carrier phone numbers, receive SMS, and refill prepaid lines via natural language.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "meisim-mcp-server": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "meisim",
+    "esim",
+    "phone-number",
+    "sms",
+    "twilio-alternative",
+    "ai-agent",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT",
+  "author": "MeiSIM USA <support@meisimusa.com>",
+  "homepage": "https://www.meisimusa.com/api-for-ai-agents.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shauliko/mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shauliko/mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0"
+  }
+}
